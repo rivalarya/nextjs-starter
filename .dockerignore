@@ -1,5 +1,9 @@
 node_modules
 .next
-.github
-*.md
 .git
+.github
+.env*
+*.md
+Dockerfile
+docker-compose*.yml
+.dockerignore
